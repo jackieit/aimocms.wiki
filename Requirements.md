@@ -87,13 +87,15 @@
 ## 目录结构  
 
 
-    admin     后台目录可独立运行
+    admin           后台目录可独立运行
         includes
         lang  
         index.php   
-    cache  
-        tpl
-        data
+        resources   上传资源暂时存储目录。 可写
+        templates   管理模板目录
+    cache           可写
+        tpl         模板缓存
+        data        数据缓存
     includes  
     lang      前台语言目录
     plugins   插件目录   
@@ -103,9 +105,11 @@
             mobile  
             ipad 
             app  
+            ...
+
     static    
          css
-         js   
+         js
     content 
          
     index.php  
