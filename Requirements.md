@@ -87,16 +87,16 @@
 ## 目录结构  
 
 
-    admin           后台目录可独立运行
+    backend         后台目录可独立运行
         includes
         lang  
         index.php   
         resources   上传资源暂时存储目录。 可写
-        templates   管理模板目录
+        skin        管理模板目录
     cache           可写
         tpl         模板缓存
         data        数据缓存
-    includes  
+    includes        常用类库
     lang      前台语言目录
     plugins   插件目录   
     themes    主题模板目录
@@ -111,6 +111,6 @@
          css
          js
     content 
-         
+    config.php     
     index.php  
     .htaccess  
