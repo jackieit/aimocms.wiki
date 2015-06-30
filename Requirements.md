@@ -87,6 +87,26 @@
 ## 目录结构  
 
 
-    admin     后台 
+    admin     后台目录可独立运行
+        includes
+        lang  
+        index.php   
+    cache  
+        tpl
+        data
     includes  
+    lang      前台语言目录
+    plugins   插件目录   
+    themes    主题模板目录
+        default
+            default  
+            mobile  
+            ipad 
+            app  
+    static    
+         css
+         js   
+    content 
+         
     index.php  
+    .htaccess  
