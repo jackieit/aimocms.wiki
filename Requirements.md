@@ -87,7 +87,7 @@
 ## 目录结构  
 
 `
-admin     后台 
-includes  
-index.php  
+    admin     后台 
+    includes  
+    index.php  
 `
