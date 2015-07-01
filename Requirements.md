@@ -101,7 +101,8 @@
         vendor                  第三方类库 
         controller.class.php    核心控制器文件
         db.class.php            数据库操作类  
-        dI.class.php            依赖注入类
+        di.class.php            依赖注入类
+        functions.php           能用函数文件
         plugin.class.php        插件管理类
        
     lang      前台语言目录
