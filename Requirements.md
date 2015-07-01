@@ -98,8 +98,16 @@
         data        数据缓存
     controllers     控制器
     includes        常用类库
+        vendor                  第三方类库 
+        controller.class.php    核心控制器文件
+        db.class.php            数据库操作类  
+        dI.class.php            依赖注入类
+        plugin.class.php        插件管理类
+       
     lang      前台语言目录
-    plugins   插件目录   
+    plugins   插件目录  
+        pluginname
+            readme.txt
     themes    主题模板目录
         default
             default  
@@ -114,7 +122,7 @@
          js
              vendor             第三方框架目录
                  jquery.min.js
-             common.js
+             main.js
          img
     content          web 上传目录 
     config.php     
