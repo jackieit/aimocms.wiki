@@ -87,45 +87,4 @@
 ## 目录结构  
 
 
-    backend         后台目录可独立运行 目录随意改名
-        includes
-        lang
-        controllers 控制器目录  
-        index.php   
-        skin        管理模板目录
-    cache           可写
-        tpl         模板缓存
-        data        数据缓存
-    controllers     控制器
-    includes        常用类库
-        vendor                  第三方类库 
-        controller.class.php    核心控制器文件
-        db.class.php            数据库操作类  
-        di.class.php            依赖注入类
-        functions.php           能用函数文件
-        plugin.class.php        插件管理类
-       
-    lang      前台语言目录
-    plugins   插件目录  
-        pluginname
-            readme.txt
-    themes    主题模板目录
-        default
-            default  
-            mobile  
-            ipad 
-            app  
-            ...
-
-    static    
-         css
-             main.css
-         js
-             vendor             第三方框架目录
-                 jquery.min.js
-             main.js
-         img
-    content          web 上传目录 
-    config.php     
-    index.php  
-    .htaccess  
+基于Yii2高级模板
